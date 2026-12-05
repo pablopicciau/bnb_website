@@ -1,50 +1,66 @@
 {
   "https://www.meribnb.it/": {
-    "date": "2026-11-22",
-    "sha1": "a27489e9b8e9252489b086f99f7bf4b75baf6303"
+    "date": "2026-12-05",
+    "sha1": "fff76278a2b64b9b9c7e8f52dd5ec9f1597e0903"
   },
   "https://www.meribnb.it/cosa-vedere-a-castello/": {
-    "date": "2026-11-22",
-    "sha1": "d5ac206c3987fe6bd4bd705002745508ceb84cd6"
+    "date": "2026-12-05",
+    "sha1": "364bc0bb824654ad37fb268f543df4ce0ad469ab"
   },
   "https://www.meribnb.it/en/": {
-    "date": "2026-11-22",
-    "sha1": "3747942dbd67d8d756966ac20d3244225f3ff2bf"
+    "date": "2026-12-05",
+    "sha1": "31f8ac898df459c6497c74cee42cfab8b0d116c3"
   },
   "https://www.meribnb.it/en/parking/": {
-    "date": "2026-11-22",
-    "sha1": "198415d00130a5f034aa93be7ffde5d14d424284"
+    "date": "2026-12-05",
+    "sha1": "f05dd462b1d704d2a09b5debace1a6093830869f"
+  },
+  "https://www.meribnb.it/en/privacy/": {
+    "date": "2026-12-05",
+    "sha1": "1dfe05fd71948aec4c5fa22a2147eb53e7629473"
   },
   "https://www.meribnb.it/en/things-to-see-in-castello/": {
-    "date": "2026-11-22",
-    "sha1": "20216b5f6d14681303970388e8168a2945c3b365"
+    "date": "2026-12-05",
+    "sha1": "17bf887377445db06cdb665e119d6cf21335616c"
   },
   "https://www.meribnb.it/es/": {
-    "date": "2026-11-22",
-    "sha1": "76eb3e83ff9c84ea838174e55819ace5e8e29ea1"
+    "date": "2026-12-05",
+    "sha1": "48f24f7efd8b36d4b55974d604166fff523f11dd"
   },
   "https://www.meribnb.it/es/aparcamiento/": {
-    "date": "2026-11-22",
-    "sha1": "c0ff5c671e96f2fba6d5ee63ac9bd7dbc171170d"
+    "date": "2026-12-05",
+    "sha1": "9ae0a1e99219dfa657a7801292c89816a71add08"
+  },
+  "https://www.meribnb.it/es/privacidad/": {
+    "date": "2026-12-05",
+    "sha1": "aa084ea2f939808e1a1e6d0c95891d2995c8408b"
   },
   "https://www.meribnb.it/es/que-ver-en-castello/": {
-    "date": "2026-11-22",
-    "sha1": "4be38ad1f08f1054caca00f6c1038b1e58dfb84d"
+    "date": "2026-12-05",
+    "sha1": "c8c3ad8c6566f2271d9377a067438cbc3ab206b0"
   },
   "https://www.meribnb.it/fr/": {
-    "date": "2026-11-22",
-    "sha1": "b37717083d83f3ba07b5d582efeaf039ac445205"
+    "date": "2026-12-05",
+    "sha1": "b13c8ccefe7dd5f150e2c04dc7246f251ae99f7e"
+  },
+  "https://www.meribnb.it/fr/confidentialite/": {
+    "date": "2026-12-05",
+    "sha1": "6875aa62e1fcc9cc989600d25b8b1486199c53a2"
   },
   "https://www.meribnb.it/fr/que-voir-a-castello/": {
-    "date": "2026-11-22",
-    "sha1": "a77d2946d7648b4a082f509fd9781aee8578f53b"
+    "date": "2026-12-05",
+    "sha1": "9b31ebe8d17598b9573a54f964f0f8541c86fb76"
   },
   "https://www.meribnb.it/fr/stationnement/": {
-    "date": "2026-11-22",
-    "sha1": "710cb394aad4405696734ccaf1e2c031ac0d3a8f"
+    "date": "2026-12-05",
+    "sha1": "1cc4816f49fba07b0a3e52b41014281e80b6e8ce"
   },
   "https://www.meribnb.it/parcheggi/": {
-    "date": "2026-11-22",
-    "sha1": "c997a2447b9448b4f8b05cdd1ebf6de5d95eef89"
+    "date": "2026-12-05",
+    "sha1": "d25693fcbcfebece5ef4197a79f984c279d59092"
+  },
+  "https://www.meribnb.it/privacy/": {
+    "date": "2026-12-05",
+    "sha1": "ae86ac257597a73abe04640cfb98b8755bb00396"
   }
 }

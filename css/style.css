@@ -809,6 +809,30 @@ h1 .hero-eyebrow {
   box-shadow: var(--shadow);
   background: var(--sand-deep);
 }
+.parking-map iframe[hidden] { display: none; }
+.map-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 1.5rem;
+  border: 1.5px dashed rgba(20, 66, 79, 0.35);
+  border-radius: var(--radius);
+  background: var(--sand-deep);
+  color: var(--sea);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.map-placeholder:hover,
+.map-placeholder:focus-visible { border-color: var(--terracotta); background: var(--sand); }
+.map-placeholder[hidden] { display: none; }
+.map-placeholder-title { font-weight: 600; font-size: 1.05rem; }
+.map-placeholder-note { max-width: 34ch; font-size: 0.85rem; line-height: 1.5; color: var(--ink-soft); }
 .map-caption { margin-top: 0.6rem; font-weight: 600; color: var(--sea); }
 
 .tab-panel + .tab-panel { margin-top: 2.5rem; }
@@ -1053,6 +1077,21 @@ button.btn-outline { background: transparent; }
 .checkin-instructions p { white-space: pre-line; }
 .checkin-instructions p + p { margin-top: 0.8rem; }
 .result-email { color: var(--ink-soft); font-size: 0.92rem; }
+
+/* ---------- Pagina privacy ---------- */
+
+.legal h2 {
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  margin: 2.4rem 0 0.7rem;
+  scroll-margin-top: 100px;
+}
+.legal h2:first-child { margin-top: 0; }
+.legal p + p,
+.legal ul + p { margin-top: 0.8rem; }
+.legal ul { padding-left: 1.3rem; }
+.legal li + li { margin-top: 0.55rem; }
+.legal-updated { margin-top: 2.4rem; color: var(--ink-soft); font-style: italic; }
+.footer-legal a { text-decoration: underline; }
 
 /* ---------- Responsive ---------- */
 

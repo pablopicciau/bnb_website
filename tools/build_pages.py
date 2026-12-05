@@ -200,6 +200,7 @@ T = {
             ("A che ora sono il check-in e il check-out?", "Il check-in è dalle 15:00 alle 20:00; per orari diversi basta avvisarci. Il check-out è entro le 10:30. Potete fare il check-in online in anticipo dal pulsante in cima alla pagina."),
             ("La colazione è inclusa?", "No, la colazione non è inclusa nel prezzo. Nei dintorni ci sono bar e caffè dove fare colazione, a pochi minuti a piedi."),
             ("Come si prenota? C'è uno sconto prenotando direttamente?", f"Sì: prenotando per telefono al {PHONE} avete il 10% di sconto rispetto alla tariffa di Booking. Potete scriverci anche su WhatsApp allo stesso numero o via email a {EMAIL}: rispondiamo in giornata."),
+            ("C'è l'imposta di soggiorno?", "Sì, il Comune di Cagliari applica l'imposta di soggiorno: 2 € a persona per notte (3 € a luglio, agosto e settembre), solo per le prime 5 notti consecutive. Non la pagano, tra gli altri, i residenti a Cagliari, i bambini sotto i 12 anni e chi ha compiuto 70 anni. Si paga direttamente a noi durante il soggiorno e vi rilasciamo la ricevuta."),
             ("Le camere hanno il bagno privato?", "Sì, ogni camera ha il bagno privato con doccia, asciugacapelli e set di cortesia."),
             ("Quante persone può ospitare la camera?", "La Camera Matrimoniale ospita fino a 2 persone, con un letto matrimoniale. La Camera con Cucina al momento non è disponibile."),
             ("Ci sono Wi-Fi e aria condizionata?", "Sì: il Wi-Fi è gratuito e veloce in tutta la struttura, e ogni camera ha aria condizionata e riscaldamento autonomi."),
@@ -335,6 +336,7 @@ T = {
             ("What are the check-in and check-out times?", "Check-in is from 3:00 PM to 8:00 PM; just let us know if you need a different time. Check-out is by 10:30 AM. You can complete online check-in in advance using the button at the top of the page."),
             ("Is breakfast included?", "No, breakfast is not included in the price. There are bars and cafés for breakfast a few minutes' walk away."),
             ("How do I book? Is there a discount for booking direct?", f"Yes: book by phone on {PHONE_INTL} and you get 10% off the Booking.com rate. You can also message us on WhatsApp at the same number or email us at {EMAIL}: we reply within the day."),
+            ("Is there a tourist tax?", "Yes, the City of Cagliari charges a tourist tax: €2 per person per night (€3 in July, August and September), only for the first 5 consecutive nights. Exemptions include Cagliari residents, children under 12 and guests aged 70 or over. You pay it directly to us during your stay and we give you a receipt."),
             ("Do the rooms have a private bathroom?", "Yes, every room has a private bathroom with shower, hairdryer and toiletries."),
             ("How many guests can the room sleep?", "The Double Room sleeps up to 2 guests in a double bed. The Room with Kitchenette is currently unavailable."),
             ("Is there Wi-Fi and air conditioning?", "Yes: free, fast Wi-Fi throughout the property, and every room has its own air conditioning and heating."),
@@ -470,6 +472,7 @@ T = {
             ("Quels sont les horaires d'arrivée et de départ ?", "L'arrivée se fait de 15 h à 20 h ; pour un autre horaire, prévenez-nous. Le départ se fait avant 10 h 30. Vous pouvez faire le check-in en ligne à l'avance grâce au bouton en haut de la page."),
             ("Le petit-déjeuner est-il inclus ?", "Non, le petit-déjeuner n'est pas inclus dans le prix. Il y a des bars et des cafés pour le petit-déjeuner à quelques minutes à pied."),
             ("Comment réserver ? Y a-t-il une remise en réservant en direct ?", f"Oui : en réservant par téléphone au {PHONE_INTL}, vous bénéficiez de 10 % de remise par rapport au tarif Booking. Vous pouvez aussi nous écrire sur WhatsApp au même numéro ou par e-mail à {EMAIL} : nous répondons dans la journée."),
+            ("Y a-t-il une taxe de séjour ?", "Oui, la commune de Cagliari applique une taxe de séjour : 2 € par personne et par nuit (3 € en juillet, août et septembre), uniquement pour les 5 premières nuits consécutives. En sont notamment exonérés les résidents de Cagliari, les enfants de moins de 12 ans et les personnes de 70 ans et plus. Elle se règle directement auprès de nous pendant le séjour, et nous vous remettons un reçu."),
             ("Les chambres ont-elles une salle de bains privative ?", "Oui, chaque chambre dispose d'une salle de bains privative avec douche, sèche-cheveux et produits d'accueil."),
             ("Combien de personnes peut accueillir la chambre ?", "La chambre double accueille jusqu'à 2 personnes, avec un lit double. La chambre avec kitchenette est actuellement indisponible."),
             ("Y a-t-il le Wi-Fi et la climatisation ?", "Oui : Wi-Fi gratuit et rapide dans toute la maison, et chaque chambre a sa climatisation et son chauffage individuels."),
@@ -604,6 +607,7 @@ T = {
             ("¿A qué hora son el check-in y el check-out?", "El check-in es de 15:00 a 20:00; si necesitas otro horario, avísanos. El check-out es antes de las 10:30. Puedes hacer el check-in online con antelación desde el botón de arriba de la página."),
             ("¿El desayuno está incluido?", "No, el desayuno no está incluido en el precio. Cerca hay bares y cafeterías para desayunar, a pocos minutos a pie."),
             ("¿Cómo se reserva? ¿Hay descuento reservando directamente?", f"Sí: reservando por teléfono al {PHONE_INTL} tienes un 10 % de descuento sobre la tarifa de Booking. También puedes escribirnos por WhatsApp al mismo número o por e-mail a {EMAIL}: respondemos en el día."),
+            ("¿Hay tasa turística?", "Sí, el Ayuntamiento de Cagliari aplica una tasa turística: 2 € por persona y noche (3 € en julio, agosto y septiembre), solo por las primeras 5 noches consecutivas. Están exentos, entre otros, los residentes en Cagliari, los niños menores de 12 años y las personas de 70 años o más. Se paga directamente a nosotros durante la estancia y te damos el recibo."),
             ("¿Las habitaciones tienen baño privado?", "Sí, cada habitación tiene baño privado con ducha, secador de pelo y artículos de aseo."),
             ("¿Cuántas personas caben en la habitación?", "La habitación doble aloja hasta 2 personas, con una cama de matrimonio. La habitación con cocina no está disponible por ahora."),
             ("¿Hay Wi-Fi y aire acondicionado?", "Sí: Wi-Fi gratis y rápido en todo el alojamiento, y cada habitación tiene aire acondicionado y calefacción independientes."),
@@ -647,7 +651,9 @@ PARK_DIR = {"it": "parcheggi", "en": "en/parking", "fr": "fr/stationnement", "es
 GUIDE_DIR = {"it": "cosa-vedere-a-castello", "en": "en/things-to-see-in-castello",
              "fr": "fr/que-voir-a-castello", "es": "es/que-ver-en-castello"}
 CHECKIN_DIR = {"it": "checkin", "en": "en/check-in", "fr": "fr/check-in", "es": "es/check-in"}
-PAGE_DIRS = {"home": HOME_DIR, "parking": PARK_DIR, "guide": GUIDE_DIR, "checkin": CHECKIN_DIR}
+PRIVACY_DIR = {"it": "privacy", "en": "en/privacy", "fr": "fr/confidentialite", "es": "es/privacidad"}
+PAGE_DIRS = {"home": HOME_DIR, "parking": PARK_DIR, "guide": GUIDE_DIR, "checkin": CHECKIN_DIR,
+             "privacy": PRIVACY_DIR}
 
 # Destinazione del percorso a piedi su Google Maps
 DEST = "Via Alberto Lamarmora 18, 09124 Cagliari"
@@ -695,6 +701,8 @@ P = {
             ("🛡️", "Vuoi un posto coperto, aperto 24 ore", "Multipiano Regina Elena: circa €1,70 l'ora, massimo €10 al giorno.", "multipiano"),
         ],
         "map_title": "Mappa",
+        "map_load": "Mostra la mappa",
+        "map_note": "La mappa è di Google Maps: si carica solo se la apri, e da quel momento Google può usare i suoi cookie.",
         "tabs_label": "Tipi di parcheggio",
         "tabs": {"free": "Parcheggi gratuiti", "paid": "Parcheggi a pagamento",
                  "lifts": "Ascensori per Castello", "tips": "Consigli utili"},
@@ -763,6 +771,8 @@ P = {
             ("🛡️", "Covered and open 24/7", "Regina Elena multi-storey car park: about €1.70 per hour, €10 per day maximum.", "multipiano"),
         ],
         "map_title": "Map",
+        "map_load": "Show the map",
+        "map_note": "The map is provided by Google Maps: it only loads if you open it, and from then on Google may use its cookies.",
         "tabs_label": "Parking types",
         "tabs": {"free": "Free parking", "paid": "Paid parking",
                  "lifts": "Lifts to Castello", "tips": "Useful tips"},
@@ -831,6 +841,8 @@ P = {
             ("🛡️", "Couvert et ouvert 24 h/24", "Parking à étages Regina Elena : environ 1,70 € de l'heure, 10 € par jour maximum.", "multipiano"),
         ],
         "map_title": "Carte",
+        "map_load": "Afficher la carte",
+        "map_note": "La carte est fournie par Google Maps : elle ne se charge que si vous l'ouvrez, et Google peut alors utiliser ses cookies.",
         "tabs_label": "Types de stationnement",
         "tabs": {"free": "Parkings gratuits", "paid": "Parkings payants",
                  "lifts": "Ascenseurs vers Castello", "tips": "Conseils utiles"},
@@ -899,6 +911,8 @@ P = {
             ("🛡️", "Cubierto y abierto 24 horas", "Aparcamiento de varias plantas Regina Elena: aprox. 1,70 € la hora, 10 € al día como máximo.", "multipiano"),
         ],
         "map_title": "Mapa",
+        "map_load": "Mostrar el mapa",
+        "map_note": "El mapa es de Google Maps: solo se carga si lo abres, y a partir de ese momento Google puede usar sus cookies.",
         "tabs_label": "Tipos de aparcamiento",
         "tabs": {"free": "Aparcamientos gratuitos", "paid": "Aparcamientos de pago",
                  "lifts": "Ascensores a Castello", "tips": "Consejos útiles"},
@@ -1850,7 +1864,7 @@ def page_href(lang, folder, page, target):
 
 
 def site_header(lang, folder, page):
-    """Intestazione con menu. `page`: "home", "parking", "guide" o "checkin"."""
+    """Intestazione con menu. `page`: "home", "parking", "guide", "privacy" o "checkin"."""
     t = T[lang]
     ids, nav = t["ids"], t["nav"]
     p = asset_prefix(folder)
@@ -1921,7 +1935,7 @@ def site_footer(lang, folder, page):
     </nav>
   </div>
   <div class="container footer-legal">
-    <p>© 2026 B&amp;B Merì · {t["rights"]}</p>
+    <p>© 2026 B&amp;B Merì · {t["rights"]} · <a href={page_href(lang, folder, page, "privacy")}>{PV[lang]["link"]}</a></p>
   </div>
 </footer>
 
@@ -2257,7 +2271,11 @@ def render_parking(lang, photos, cover):
       <div class="parking-layout">
         <aside class="parking-map" aria-label="{attr(pt["map_title"])}">
           <div class="map-sticky">
-            <iframe id="park-map" title="{attr(pt["map_title"])}" src="{attr(maps_embed(SPOTS[first]["map"]))}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <iframe id="park-map" title="{attr(pt["map_title"])}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen hidden></iframe>
+            <button type="button" class="map-placeholder" id="park-map-load" data-map-src="{attr(maps_embed(SPOTS[first]["map"]))}" data-map-name="{attr(pt["spots"][first][0])}">
+              <span class="map-placeholder-title">📍 {pt["map_load"]}</span>
+              <span class="map-placeholder-note">{pt["map_note"]}</span>
+            </button>
             <p class="map-caption">📍 <span id="park-map-name">{pt["spots"][first][0]}</span></p>
           </div>
         </aside>
@@ -2396,6 +2414,299 @@ def render_guide(lang, photos, cover):
 </main>
 """ + site_footer(lang, folder, "guide")
 
+
+# ---------------------------------------------------- pagina privacy --
+#
+# Informativa (art. 13 GDPR) per gli ospiti e per chi visita il sito. Il modulo
+# di check-in su Jotform rimanda qui. Bozza da far verificare: se cambiano
+# modulo, fornitori o procedure, aggiorna i testi e la data "updated".
+
+GARANTE = '<a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener">www.garanteprivacy.it</a>'
+MAILTO = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
+
+PV = {
+    # ===================================================== ITALIANO =====
+    "it": {
+        "title": "Privacy: come trattiamo i dati degli ospiti — B&B Merì",
+        "description": "Informativa privacy del B&B Merì di Cagliari: quali dati chiediamo per il check-in, perché, a chi li comunichiamo, per quanto li conserviamo e i tuoi diritti.",
+        "og_description": "Quali dati chiediamo agli ospiti, perché, a chi li comunichiamo e per quanto tempo li conserviamo.",
+        "crumb": "Privacy",
+        "link": "Privacy",
+        "eyebrow": "Informativa privacy",
+        "h1": "Come trattiamo i tuoi dati",
+        "intro": "Questa pagina spiega quali dati personali raccoglie il B&amp;B Merì, perché, a chi li comunica e per quanto tempo li conserva, come chiede l'art. 13 del Regolamento europeo 2016/679 (GDPR).",
+        "updated": "Ultimo aggiornamento: 5 dicembre 2026.",
+        "sections": [
+            ("titolare", "Chi tratta i tuoi dati", [
+                f"Titolare del trattamento è il B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari (CIN {CIN}). Per qualsiasi domanda sui tuoi dati scrivici a {MAILTO} o chiamaci al {PHONE_INTL}.",
+            ]),
+            ("dati", "Quali dati raccogliamo", [[
+                "<strong>Per il check-in</strong>, con il modulo online o all'arrivo: nome e cognome, sesso, data e luogo di nascita, cittadinanza e residenza di ogni ospite; tipo, numero e luogo di rilascio del documento d'identità; date di arrivo e di partenza.",
+                "<strong>Per organizzare il soggiorno</strong>: email, telefono, orario di arrivo e i messaggi che ci mandi.",
+                "<strong>Visitando il sito</strong>: i dati tecnici della connessione, come l'indirizzo IP (vedi «Il sito web»).",
+            ]]),
+            ("finalita", "Perché li usiamo", [[
+                "<strong>Registrazione degli ospiti presso la Questura</strong> tramite il portale Alloggiati Web della Polizia di Stato, come prevedono l'art. 109 del TULPS e il decreto del Ministero dell'Interno del 7 gennaio 2013. Base giuridica: obbligo di legge (art. 6.1.c GDPR).",
+                "<strong>Statistiche ufficiali sul turismo</strong>, comunicate alla Regione Autonoma della Sardegna (sistema ROSS 1000) per l'ISTAT. Base giuridica: obbligo di legge.",
+                "<strong>Imposta di soggiorno del Comune di Cagliari</strong>: data di nascita e residenza servono a calcolarla e ad applicare le esenzioni, nome e cognome a intestare la ricevuta. Base giuridica: obbligo di legge.",
+                "<strong>Organizzazione dell'arrivo e del soggiorno</strong> e risposte alle tue richieste. Base giuridica: esecuzione del contratto di soggiorno e delle misure precontrattuali che ci chiedi (art. 6.1.b GDPR).",
+                "<strong>Obblighi fiscali e contabili</strong>, come ricevute e pagamenti. Base giuridica: obbligo di legge.",
+            ]]),
+            ("obbligo", "Sei obbligato a fornirli?", [
+                "Per la registrazione sì: la legge consente di ospitare solo persone munite di un documento d'identità, e senza questi dati non possiamo accoglierti. Email, telefono e orario di arrivo ci servono per organizzare il tuo arrivo.",
+            ]),
+            ("destinatari", "A chi li comunichiamo", [[
+                "Polizia di Stato, Questura di Cagliari, tramite Alloggiati Web;",
+                "Regione Autonoma della Sardegna e ISTAT, per le statistiche sul turismo;",
+                "Comune di Cagliari, per l'imposta di soggiorno;",
+                "i fornitori dei servizi che usiamo, che trattano i dati per nostro conto: Jotform (modulo di check-in online) e Google (posta elettronica).",
+            ], "Non vendiamo e non cediamo i tuoi dati a nessuno per scopi commerciali."]),
+            ("estero", "Dati fuori dall'Unione europea", [
+                "Jotform, Google e GitHub (che ospita questo sito) sono aziende con sede negli Stati Uniti. I dati possono essere trasferiti lì solo con le garanzie previste dal GDPR, come il Data Privacy Framework UE-USA o le clausole contrattuali standard approvate dalla Commissione europea.",
+            ]),
+            ("conservazione", "Per quanto tempo li conserviamo", [[
+                "<strong>Dati inviati ad Alloggiati Web</strong>: li cancelliamo appena il portale genera la ricevuta di invio, come prevede l'art. 4-bis del decreto del 7 gennaio 2013. Conserviamo solo la ricevuta, per 5 anni.",
+                "<strong>Risposte al modulo di check-in online</strong>: le cancelliamo dopo la partenza, una volta completate le comunicazioni obbligatorie.",
+                "<strong>Ricevute dell'imposta di soggiorno e documenti fiscali</strong>: per il tempo previsto dalle norme fiscali.",
+                "<strong>Messaggi e contatti</strong>: per il tempo necessario a gestire la prenotazione e il soggiorno.",
+            ]]),
+            ("sito", "Il sito web", [[
+                "Il sito è ospitato da GitHub Pages (GitHub Inc.), che per motivi di sicurezza registra l'indirizzo IP di chi visita le pagine.",
+                "I caratteri del sito sono forniti da Google Fonts: per scaricarli, il browser comunica a Google l'indirizzo IP del tuo dispositivo.",
+                "La mappa nella guida ai parcheggi è di Google Maps e si carica solo se la apri tu: da quel momento valgono le regole privacy di Google, che può usare cookie.",
+                "Il sito non usa cookie propri né strumenti di statistica o di pubblicità.",
+            ], "Base giuridica: il nostro legittimo interesse a un sito sicuro e funzionante (art. 6.1.f GDPR). I link verso Google Maps e WhatsApp portano a servizi esterni, con le loro regole privacy."]),
+            ("diritti", "I tuoi diritti", [
+                f"Puoi chiederci in ogni momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne l'uso o riceverne una copia, e puoi opporti ai trattamenti basati sul legittimo interesse: basta scrivere a {MAILTO}. I dati che la legge ci obbliga a conservare non possono essere cancellati prima del tempo previsto. Non prendiamo decisioni automatizzate e non facciamo profilazione.",
+                f"Se ritieni che i tuoi dati siano trattati in modo non corretto, puoi presentare reclamo al Garante per la protezione dei dati personali: {GARANTE}.",
+            ]),
+        ],
+    },
+
+    # ====================================================== ENGLISH =====
+    "en": {
+        "title": "Privacy notice: how we handle guest data — B&B Merì",
+        "description": "Privacy notice of B&B Merì in Cagliari: what data we ask for at check-in, why, who we share it with, how long we keep it and what your rights are.",
+        "og_description": "What data we ask guests for, why, who we share it with and how long we keep it.",
+        "crumb": "Privacy",
+        "link": "Privacy",
+        "eyebrow": "Privacy notice",
+        "h1": "How we handle your data",
+        "intro": "This page explains what personal data B&amp;B Merì collects, why, who it is shared with and how long it is kept, as required by Article 13 of the EU General Data Protection Regulation 2016/679 (GDPR).",
+        "updated": "Last updated: 5 December 2026.",
+        "sections": [
+            ("controller", "Who handles your data", [
+                f"The data controller is B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italy (CIN {CIN}). For any question about your data, email us at {MAILTO} or call {PHONE_INTL}.",
+            ]),
+            ("data", "What data we collect", [[
+                "<strong>For check-in</strong>, through the online form or on arrival: first name and surname, sex, date and place of birth, citizenship and residence of each guest; type, number and place of issue of the identity document; arrival and departure dates.",
+                "<strong>To organise your stay</strong>: email, phone number, arrival time and the messages you send us.",
+                "<strong>When you visit the website</strong>: technical connection data, such as your IP address (see “The website”).",
+            ]]),
+            ("purposes", "Why we use it", [[
+                "<strong>Registration of guests with the police</strong> (Questura) through the State Police's Alloggiati Web portal, as required by Article 109 of the TULPS and by the Italian Ministry of the Interior decree of 7 January 2013. Legal basis: legal obligation (Art. 6(1)(c) GDPR).",
+                "<strong>Official tourism statistics</strong>, reported to the Autonomous Region of Sardinia (ROSS 1000 system) for ISTAT, the Italian National Institute of Statistics. Legal basis: legal obligation.",
+                "<strong>Cagliari tourist tax</strong>: date of birth and residence are needed to calculate it and apply exemptions, and your name to issue the receipt. Legal basis: legal obligation.",
+                "<strong>Organising your arrival and stay</strong> and answering your requests. Legal basis: performance of the accommodation contract and of pre-contractual steps taken at your request (Art. 6(1)(b) GDPR).",
+                "<strong>Tax and accounting obligations</strong>, such as receipts and payments. Legal basis: legal obligation.",
+            ]]),
+            ("mandatory", "Do you have to provide it?", [
+                "For registration, yes: Italian law only allows us to host people with an identity document, and without this data we cannot accommodate you. We need your email, phone number and arrival time to organise your arrival.",
+            ]),
+            ("recipients", "Who we share it with", [[
+                "the State Police (Questura di Cagliari), through Alloggiati Web;",
+                "the Autonomous Region of Sardinia and ISTAT, for tourism statistics;",
+                "the City of Cagliari, for the tourist tax;",
+                "the providers of the services we use, which process data on our behalf: Jotform (online check-in form) and Google (email).",
+            ], "We never sell your data or pass it on to anyone for marketing purposes."]),
+            ("transfers", "Data outside the European Union", [
+                "Jotform, Google and GitHub (which hosts this website) are companies based in the United States. Data may only be transferred there with the safeguards required by the GDPR, such as the EU-US Data Privacy Framework or the standard contractual clauses approved by the European Commission.",
+            ]),
+            ("retention", "How long we keep it", [[
+                "<strong>Data sent to Alloggiati Web</strong>: deleted as soon as the portal issues the submission receipt, as required by Article 4-bis of the decree of 7 January 2013. We only keep the receipt, for 5 years.",
+                "<strong>Online check-in form responses</strong>: deleted after your departure, once the mandatory reports have been made.",
+                "<strong>Tourist tax receipts and tax records</strong>: for the period required by tax law.",
+                "<strong>Messages and contact details</strong>: for as long as needed to manage your booking and stay.",
+            ]]),
+            ("website", "The website", [[
+                "The website is hosted by GitHub Pages (GitHub Inc.), which logs visitors' IP addresses for security purposes.",
+                "The website fonts are provided by Google Fonts: to download them, your browser sends your device's IP address to Google.",
+                "The map in the parking guide is provided by Google Maps and only loads if you open it: from then on Google's privacy rules apply, and Google may use cookies.",
+                "The website does not use its own cookies, analytics or advertising tools.",
+            ], "Legal basis: our legitimate interest in a secure, working website (Art. 6(1)(f) GDPR). Links to Google Maps and WhatsApp lead to external services with their own privacy rules."]),
+            ("rights", "Your rights", [
+                f"You can ask us at any time to access, correct or delete your data, restrict its use or receive a copy of it, and you can object to processing based on legitimate interest: just email {MAILTO}. Data that the law requires us to keep cannot be deleted before the required period ends. We do not make automated decisions or carry out profiling.",
+                f"If you believe your data is being handled incorrectly, you can lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali): {GARANTE}.",
+            ]),
+        ],
+    },
+
+    # ===================================================== FRANÇAIS =====
+    "fr": {
+        "title": "Confidentialité : données des hôtes — B&B Merì, Cagliari",
+        "description": "Politique de confidentialité du B&B Merì à Cagliari : données demandées pour le check-in, pourquoi, à qui elles sont transmises, durée de conservation et vos droits.",
+        "og_description": "Quelles données nous demandons aux hôtes, pourquoi, à qui nous les transmettons et combien de temps nous les gardons.",
+        "crumb": "Confidentialité",
+        "link": "Confidentialité",
+        "eyebrow": "Politique de confidentialité",
+        "h1": "Comment nous traitons vos données",
+        "intro": "Cette page explique quelles données personnelles le B&amp;B Merì collecte, pourquoi, à qui il les transmet et combien de temps il les conserve, comme le prévoit l'article 13 du règlement européen 2016/679 (RGPD).",
+        "updated": "Dernière mise à jour : 5 décembre 2026.",
+        "sections": [
+            ("responsable", "Qui traite vos données", [
+                f"Le responsable du traitement est le B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italie (CIN {CIN}). Pour toute question sur vos données, écrivez-nous à {MAILTO} ou appelez le {PHONE_INTL}.",
+            ]),
+            ("donnees", "Quelles données nous collectons", [[
+                "<strong>Pour le check-in</strong>, avec le formulaire en ligne ou à l'arrivée : nom et prénom, sexe, date et lieu de naissance, nationalité et résidence de chaque hôte ; type, numéro et lieu de délivrance de la pièce d'identité ; dates d'arrivée et de départ.",
+                "<strong>Pour organiser le séjour</strong> : e-mail, téléphone, heure d'arrivée et les messages que vous nous envoyez.",
+                "<strong>En visitant le site</strong> : les données techniques de connexion, comme l'adresse IP (voir « Le site web »).",
+            ]]),
+            ("finalites", "Pourquoi nous les utilisons", [[
+                "<strong>Déclaration des hôtes à la police</strong> (Questura) via le portail Alloggiati Web de la Police d'État, comme le prévoient l'article 109 du TULPS et le décret du ministère italien de l'Intérieur du 7 janvier 2013. Base légale : obligation légale (art. 6.1.c RGPD).",
+                "<strong>Statistiques officielles du tourisme</strong>, transmises à la Région autonome de Sardaigne (système ROSS 1000) pour l'ISTAT, l'institut national de statistique italien. Base légale : obligation légale.",
+                "<strong>Taxe de séjour de la commune de Cagliari</strong> : la date de naissance et la résidence servent à la calculer et à appliquer les exonérations, le nom à établir le reçu. Base légale : obligation légale.",
+                "<strong>Organisation de l'arrivée et du séjour</strong> et réponses à vos demandes. Base légale : exécution du contrat d'hébergement et des mesures précontractuelles prises à votre demande (art. 6.1.b RGPD).",
+                "<strong>Obligations fiscales et comptables</strong>, comme les reçus et les paiements. Base légale : obligation légale.",
+            ]]),
+            ("obligation", "Êtes-vous obligé de les fournir ?", [
+                "Pour la déclaration, oui : la loi italienne ne permet d'héberger que des personnes munies d'une pièce d'identité, et sans ces données nous ne pouvons pas vous accueillir. L'e-mail, le téléphone et l'heure d'arrivée nous servent à organiser votre arrivée.",
+            ]),
+            ("destinataires", "À qui nous les transmettons", [[
+                "la Police d'État (Questura de Cagliari), via Alloggiati Web ;",
+                "la Région autonome de Sardaigne et l'ISTAT, pour les statistiques du tourisme ;",
+                "la commune de Cagliari, pour la taxe de séjour ;",
+                "les fournisseurs des services que nous utilisons, qui traitent les données pour notre compte : Jotform (formulaire de check-in en ligne) et Google (messagerie).",
+            ], "Nous ne vendons ni ne cédons jamais vos données à des fins commerciales."]),
+            ("transferts", "Données hors de l'Union européenne", [
+                "Jotform, Google et GitHub (qui héberge ce site) sont des entreprises établies aux États-Unis. Les données ne peuvent y être transférées qu'avec les garanties prévues par le RGPD, comme le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou les clauses contractuelles types approuvées par la Commission européenne.",
+            ]),
+            ("conservation", "Combien de temps nous les gardons", [[
+                "<strong>Données envoyées à Alloggiati Web</strong> : supprimées dès que le portail délivre le reçu d'envoi, comme le prévoit l'article 4-bis du décret du 7 janvier 2013. Nous ne gardons que le reçu, pendant 5 ans.",
+                "<strong>Réponses au formulaire de check-in en ligne</strong> : supprimées après votre départ, une fois les déclarations obligatoires effectuées.",
+                "<strong>Reçus de la taxe de séjour et documents fiscaux</strong> : pendant la durée prévue par la loi fiscale.",
+                "<strong>Messages et coordonnées</strong> : le temps nécessaire pour gérer la réservation et le séjour.",
+            ]]),
+            ("site", "Le site web", [[
+                "Le site est hébergé par GitHub Pages (GitHub Inc.), qui enregistre l'adresse IP des visiteurs pour des raisons de sécurité.",
+                "Les polices de caractères du site sont fournies par Google Fonts : pour les télécharger, votre navigateur communique à Google l'adresse IP de votre appareil.",
+                "La carte du guide du stationnement est fournie par Google Maps et ne se charge que si vous l'ouvrez : à partir de ce moment, les règles de confidentialité de Google s'appliquent, et Google peut utiliser des cookies.",
+                "Le site n'utilise pas de cookies propres, ni d'outils de statistiques ou de publicité.",
+            ], "Base légale : notre intérêt légitime à disposer d'un site sûr et fonctionnel (art. 6.1.f RGPD). Les liens vers Google Maps et WhatsApp mènent à des services externes, avec leurs propres règles de confidentialité."]),
+            ("droits", "Vos droits", [
+                f"Vous pouvez à tout moment nous demander d'accéder à vos données, de les rectifier, de les effacer, d'en limiter l'utilisation ou d'en recevoir une copie, et vous opposer aux traitements fondés sur l'intérêt légitime : il suffit d'écrire à {MAILTO}. Les données que la loi nous oblige à conserver ne peuvent pas être effacées avant la fin de la durée prévue. Nous ne prenons aucune décision automatisée et ne faisons pas de profilage.",
+                f"Si vous estimez que vos données ne sont pas traitées correctement, vous pouvez introduire une réclamation auprès de l'autorité italienne de protection des données (Garante per la protezione dei dati personali) : {GARANTE}.",
+            ]),
+        ],
+    },
+
+    # ====================================================== ESPAÑOL =====
+    "es": {
+        "title": "Privacidad: cómo tratamos los datos — B&B Merì, Cagliari",
+        "description": "Política de privacidad del B&B Merì en Cagliari: qué datos pedimos para el check-in, por qué, a quién los comunicamos, cuánto tiempo los guardamos y tus derechos.",
+        "og_description": "Qué datos pedimos a los huéspedes, por qué, a quién los comunicamos y cuánto tiempo los guardamos.",
+        "crumb": "Privacidad",
+        "link": "Privacidad",
+        "eyebrow": "Política de privacidad",
+        "h1": "Cómo tratamos tus datos",
+        "intro": "Esta página explica qué datos personales recoge el B&amp;B Merì, por qué, a quién los comunica y cuánto tiempo los conserva, como exige el artículo 13 del Reglamento europeo 2016/679 (RGPD).",
+        "updated": "Última actualización: 5 de diciembre de 2026.",
+        "sections": [
+            ("responsable", "Quién trata tus datos", [
+                f"El responsable del tratamiento es el B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italia (CIN {CIN}). Para cualquier pregunta sobre tus datos, escríbenos a {MAILTO} o llámanos al {PHONE_INTL}.",
+            ]),
+            ("datos", "Qué datos recogemos", [[
+                "<strong>Para el check-in</strong>, con el formulario online o a la llegada: nombre y apellidos, sexo, fecha y lugar de nacimiento, ciudadanía y residencia de cada huésped; tipo, número y lugar de expedición del documento de identidad; fechas de llegada y salida.",
+                "<strong>Para organizar la estancia</strong>: e-mail, teléfono, hora de llegada y los mensajes que nos envías.",
+                "<strong>Al visitar la web</strong>: los datos técnicos de la conexión, como la dirección IP (ver «El sitio web»).",
+            ]]),
+            ("finalidades", "Para qué los usamos", [[
+                "<strong>Registro de los huéspedes ante la policía</strong> (Questura) a través del portal Alloggiati Web de la Policía del Estado, como establecen el artículo 109 del TULPS y el decreto del Ministerio del Interior italiano del 7 de enero de 2013. Base jurídica: obligación legal (art. 6.1.c RGPD).",
+                "<strong>Estadísticas oficiales de turismo</strong>, comunicadas a la Región Autónoma de Cerdeña (sistema ROSS 1000) para el ISTAT, el instituto nacional de estadística italiano. Base jurídica: obligación legal.",
+                "<strong>Tasa turística del Ayuntamiento de Cagliari</strong>: la fecha de nacimiento y la residencia sirven para calcularla y aplicar las exenciones, y el nombre para emitir el recibo. Base jurídica: obligación legal.",
+                "<strong>Organización de la llegada y la estancia</strong> y respuestas a tus solicitudes. Base jurídica: ejecución del contrato de alojamiento y de las medidas precontractuales que nos pides (art. 6.1.b RGPD).",
+                "<strong>Obligaciones fiscales y contables</strong>, como recibos y pagos. Base jurídica: obligación legal.",
+            ]]),
+            ("obligacion", "¿Estás obligado a facilitarlos?", [
+                "Para el registro, sí: la ley italiana solo permite alojar a personas con documento de identidad, y sin estos datos no podemos alojarte. El e-mail, el teléfono y la hora de llegada nos sirven para organizar tu llegada.",
+            ]),
+            ("destinatarios", "A quién los comunicamos", [[
+                "la Policía del Estado (Questura de Cagliari), a través de Alloggiati Web;",
+                "la Región Autónoma de Cerdeña y el ISTAT, para las estadísticas de turismo;",
+                "el Ayuntamiento de Cagliari, para la tasa turística;",
+                "los proveedores de los servicios que usamos, que tratan los datos por cuenta nuestra: Jotform (formulario de check-in online) y Google (correo electrónico).",
+            ], "Nunca vendemos ni cedemos tus datos a nadie con fines comerciales."]),
+            ("transferencias", "Datos fuera de la Unión Europea", [
+                "Jotform, Google y GitHub (que aloja esta web) son empresas con sede en Estados Unidos. Los datos solo pueden transferirse allí con las garantías previstas por el RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo aprobadas por la Comisión Europea.",
+            ]),
+            ("conservacion", "Cuánto tiempo los guardamos", [[
+                "<strong>Datos enviados a Alloggiati Web</strong>: se borran en cuanto el portal emite el recibo de envío, como establece el artículo 4-bis del decreto del 7 de enero de 2013. Solo guardamos el recibo, durante 5 años.",
+                "<strong>Respuestas al formulario de check-in online</strong>: se borran después de tu salida, una vez hechas las comunicaciones obligatorias.",
+                "<strong>Recibos de la tasa turística y documentos fiscales</strong>: durante el plazo que fija la normativa fiscal.",
+                "<strong>Mensajes y datos de contacto</strong>: el tiempo necesario para gestionar la reserva y la estancia.",
+            ]]),
+            ("web", "El sitio web", [[
+                "La web está alojada en GitHub Pages (GitHub Inc.), que por motivos de seguridad registra la dirección IP de quien visita las páginas.",
+                "Las fuentes tipográficas de la web las proporciona Google Fonts: para descargarlas, tu navegador comunica a Google la dirección IP de tu dispositivo.",
+                "El mapa de la guía de aparcamiento es de Google Maps y solo se carga si lo abres: desde ese momento se aplican las normas de privacidad de Google, que puede usar cookies.",
+                "La web no usa cookies propias ni herramientas de estadística o de publicidad.",
+            ], "Base jurídica: nuestro interés legítimo en una web segura y que funcione (art. 6.1.f RGPD). Los enlaces a Google Maps y WhatsApp llevan a servicios externos, con sus propias normas de privacidad."]),
+            ("derechos", "Tus derechos", [
+                f"Puedes pedirnos en cualquier momento acceder a tus datos, rectificarlos, suprimirlos, limitar su uso o recibir una copia, y oponerte a los tratamientos basados en el interés legítimo: basta con escribir a {MAILTO}. Los datos que la ley nos obliga a conservar no pueden borrarse antes del plazo previsto. No tomamos decisiones automatizadas ni elaboramos perfiles.",
+                f"Si crees que tus datos no se tratan correctamente, puedes presentar una reclamación ante la autoridad italiana de protección de datos (Garante per la protezione dei dati personali): {GARANTE}.",
+            ]),
+        ],
+    },
+}
+
+
+def privacy_structured_data(lang, pv, photos):
+    folder = PRIVACY_DIR[lang]
+    return [("WebPage, BreadcrumbList", graph(
+        webpage_entity(lang, folder, pv["title"], pv["description"], crumbs=True),
+        breadcrumb_entity(lang, folder, pv["crumb"]),
+        bnb_entity(lang, photos, full=False),
+        website_entity(),
+    ))]
+
+
+def render_privacy(lang, photos, cover):
+    pv = PV[lang]
+    folder = PRIVACY_DIR[lang]
+    home = rel(folder, HOME_DIR[lang])
+
+    def block(b):
+        if isinstance(b, list):
+            items = "\n".join(f"        <li>{item}</li>" for item in b)
+            return f"      <ul>\n{items}\n      </ul>"
+        return f"      <p>{b}</p>"
+
+    body = "\n".join(
+        f'      <h2 id="{sid}">{h2}</h2>\n' + "\n".join(block(b) for b in blocks)
+        for sid, h2, blocks in pv["sections"])
+
+    return head(lang, folder, PRIVACY_DIR, pv["title"], pv["description"], pv["og_description"],
+                privacy_structured_data(lang, pv, photos), cover) \
+        + site_header(lang, folder, "privacy") + f"""
+<main class="legal-page">
+
+  <section class="page-hero">
+    <div class="container narrow">
+      <a class="back-link" href="{home}">← {P[lang]["back"]}</a>
+      <p class="hero-eyebrow">{pv["eyebrow"]}</p>
+      <h1>{pv["h1"]}</h1>
+      <p class="hero-sub">{pv["intro"]}</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container narrow legal">
+{body}
+      <p class="legal-updated">{pv["updated"]}</p>
+    </div>
+  </section>
+
+</main>
+""" + site_footer(lang, folder, "privacy")
 
 # ------------------------------------------------ pagina check-in --
 #
@@ -2777,6 +3088,7 @@ def sitemap(dates, photos):
     urls = "".join(entry(HOME_DIR, l, images) for l in LANGS)
     urls += "".join(entry(PARK_DIR, l) for l in LANGS)
     urls += "".join(entry(GUIDE_DIR, l) for l in LANGS)
+    urls += "".join(entry(PRIVACY_DIR, l) for l in LANGS)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
@@ -2825,6 +3137,8 @@ def llms_txt(photos, dates):
         pages.append(f"- [{plain(P[l]['h1'].replace('<br>', ' '))} — {T[l]['lang_name']}]({url_of(PARK_DIR[l])}): {P[l]['description']}")
     for l in LANGS:
         pages.append(f"- [{plain(G[l]['h1'].replace('<br>', ' '))} — {T[l]['lang_name']}]({url_of(GUIDE_DIR[l])}): {G[l]['description']}")
+    for l in LANGS:
+        pages.append(f"- [{PV[l]['h1']} — {T[l]['lang_name']}]({url_of(PRIVACY_DIR[l])}): {PV[l]['description']}")
     checkin = url_of(CHECKIN_DIR["it"]) if CHECKIN_FORM_LIVE else CHECKIN_URL
     pages.append(f"- [Check-in online]({checkin}): modulo per gli ospiti che hanno già prenotato / form for guests who have already booked")
     if SAME_AS:
@@ -2896,7 +3210,8 @@ def main():
     for lang in LANGS:
         pages = [(HOME_DIR[lang], render_home(lang, photos, cover)),
                  (PARK_DIR[lang], render_parking(lang, photos, cover)),
-                 (GUIDE_DIR[lang], render_guide(lang, photos, cover))]
+                 (GUIDE_DIR[lang], render_guide(lang, photos, cover)),
+                 (PRIVACY_DIR[lang], render_privacy(lang, photos, cover))]
         for folder, html in pages:
             html, dates[url_of(folder)] = stamp_lastmod(url_of(folder), html, store)
             write_page(folder, html)

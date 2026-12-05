@@ -97,6 +97,9 @@
   });
   var map = document.getElementById('park-map');
   var mapName = document.getElementById('park-map-name');
+  // La mappa di Google si carica solo quando l'ospite la chiede (pulsante
+  // "Mostra la mappa" o "Mostra sulla mappa"): prima nessun dato va a Google.
+  var mapLoad = document.getElementById('park-map-load');
   var narrow = window.matchMedia('(max-width: 860px)');
 
   function activate(id) {
@@ -108,10 +111,22 @@
     });
   }
 
-  function showOnMap(button, scroll) {
+  function showOnMap(button, scroll, load) {
     if (!map || !button) return;
-    map.src = button.getAttribute('data-map-src');
-    if (mapName) mapName.textContent = button.getAttribute('data-map-name');
+    var src = button.getAttribute('data-map-src');
+    var name = button.getAttribute('data-map-name');
+    if (mapName) mapName.textContent = name;
+    if (map.hidden && !load) {
+      // Mappa non ancora aperta: aggiorna solo il luogo che mostrera'
+      if (mapLoad) {
+        mapLoad.setAttribute('data-map-src', src);
+        mapLoad.setAttribute('data-map-name', name);
+      }
+      return;
+    }
+    map.src = src;
+    map.hidden = false;
+    if (mapLoad) mapLoad.hidden = true;
     // Su telefono la mappa sta in alto: ci porta lo sguardo
     if (scroll && narrow.matches) map.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
@@ -146,7 +161,7 @@
 
   document.addEventListener('click', function (e) {
     var mapButton = e.target.closest('[data-map-src]');
-    if (mapButton) showOnMap(mapButton, true);
+    if (mapButton) showOnMap(mapButton, mapButton !== mapLoad, true);
     var pick = e.target.closest('[data-spot]');
     if (pick) {
       e.preventDefault();

@@ -38,7 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=c88d4929">
+  <link rel="stylesheet" href="../css/style.css?v=9f639991">
 
   <!-- Dati strutturati: WebPage, BreadcrumbList, ParkingFacility -->
   <script type="application/ld+json">
@@ -58,7 +58,7 @@
       "about": {
         "@id": "https://www.meribnb.it/#bnb"
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-05",
       "breadcrumb": {
         "@id": "https://www.meribnb.it/parcheggi/#breadcrumb"
       },
@@ -273,7 +273,11 @@
       <div class="parking-layout">
         <aside class="parking-map" aria-label="Mappa">
           <div class="map-sticky">
-            <iframe id="park-map" title="Mappa" src="https://www.google.com/maps?q=Porta+Cristina%2C+Cagliari&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <iframe id="park-map" title="Mappa" referrerpolicy="no-referrer-when-downgrade" allowfullscreen hidden></iframe>
+            <button type="button" class="map-placeholder" id="park-map-load" data-map-src="https://www.google.com/maps?q=Porta+Cristina%2C+Cagliari&amp;z=16&amp;output=embed" data-map-name="Viale Buoncammino">
+              <span class="map-placeholder-title">📍 Mostra la mappa</span>
+              <span class="map-placeholder-note">La mappa è di Google Maps: si carica solo se la apri, e da quel momento Google può usare i suoi cookie.</span>
+            </button>
             <p class="map-caption">📍 <span id="park-map-name">Viale Buoncammino</span></p>
           </div>
         </aside>
@@ -478,10 +482,10 @@
     </nav>
   </div>
   <div class="container footer-legal">
-    <p>© 2026 B&amp;B Merì · Tutti i diritti riservati</p>
+    <p>© 2026 B&amp;B Merì · Tutti i diritti riservati · <a href="../privacy/">Privacy</a></p>
   </div>
 </footer>
 
-<script src="../js/main.js?v=460c7ebe" defer></script>
+<script src="../js/main.js?v=e89ca7f4" defer></script>
 </body>
 </html>
