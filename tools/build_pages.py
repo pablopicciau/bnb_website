@@ -38,7 +38,7 @@ PHONE_INTL = "+39 352 036 8357"
 TEL = "+393520368357"
 WHATSAPP = "393520368357"
 EMAIL = "meri.bnb.cagliari@gmail.com"
-CHECKIN_URL = "https://form.jotform.com/262836960089066"
+CHECKIN_URL = "https://form.jotform.com/263382856876374"
 CIN = "IT092009C2000U6994"   # Codice Identificativo Nazionale della struttura
 
 # Check-in online sul sito. Il modulo invia i dati al gestionale (VPS), che
@@ -2435,7 +2435,7 @@ PV = {
         "eyebrow": "Informativa privacy",
         "h1": "Come trattiamo i tuoi dati",
         "intro": "Questa pagina spiega quali dati personali raccoglie il B&amp;B Merì, perché, a chi li comunica e per quanto tempo li conserva, come chiede l'art. 13 del Regolamento europeo 2016/679 (GDPR).",
-        "updated": "Ultimo aggiornamento: 5 dicembre 2026.",
+        "updated": "Ultimo aggiornamento: 6 dicembre 2026.",
         "sections": [
             ("titolare", "Chi tratta i tuoi dati", [
                 f"Titolare del trattamento è il B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari (CIN {CIN}). Per qualsiasi domanda sui tuoi dati scrivici a {MAILTO} o chiamaci al {PHONE_INTL}.",
@@ -2444,7 +2444,7 @@ PV = {
                 "<strong>Per il check-in</strong>, con il modulo online o all'arrivo: nome e cognome, sesso, data e luogo di nascita, cittadinanza e residenza di ogni ospite; tipo, numero e luogo di rilascio del documento d'identità; date di arrivo e di partenza.",
                 "<strong>Per organizzare il soggiorno</strong>: email, telefono, orario di arrivo e i messaggi che ci mandi.",
                 "<strong>Visitando il sito</strong>: i dati tecnici della connessione, come l'indirizzo IP (vedi «Il sito web»).",
-            ]]),
+            ], "Non chiediamo foto o copie dei documenti."]),
             ("finalita", "Perché li usiamo", [[
                 "<strong>Registrazione degli ospiti presso la Questura</strong> tramite il portale Alloggiati Web della Polizia di Stato, come prevedono l'art. 109 del TULPS e il decreto del Ministero dell'Interno del 7 gennaio 2013. Base giuridica: obbligo di legge (art. 6.1.c GDPR).",
                 "<strong>Statistiche ufficiali sul turismo</strong>, comunicate alla Regione Autonoma della Sardegna (sistema ROSS 1000) per l'ISTAT. Base giuridica: obbligo di legge.",
@@ -2493,7 +2493,7 @@ PV = {
         "eyebrow": "Privacy notice",
         "h1": "How we handle your data",
         "intro": "This page explains what personal data B&amp;B Merì collects, why, who it is shared with and how long it is kept, as required by Article 13 of the EU General Data Protection Regulation 2016/679 (GDPR).",
-        "updated": "Last updated: 5 December 2026.",
+        "updated": "Last updated: 6 December 2026.",
         "sections": [
             ("controller", "Who handles your data", [
                 f"The data controller is B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italy (CIN {CIN}). For any question about your data, email us at {MAILTO} or call {PHONE_INTL}.",
@@ -2502,7 +2502,7 @@ PV = {
                 "<strong>For check-in</strong>, through the online form or on arrival: first name and surname, sex, date and place of birth, citizenship and residence of each guest; type, number and place of issue of the identity document; arrival and departure dates.",
                 "<strong>To organise your stay</strong>: email, phone number, arrival time and the messages you send us.",
                 "<strong>When you visit the website</strong>: technical connection data, such as your IP address (see “The website”).",
-            ]]),
+            ], "We do not ask for photos or copies of your documents."]),
             ("purposes", "Why we use it", [[
                 "<strong>Registration of guests with the police</strong> (Questura) through the State Police's Alloggiati Web portal, as required by Article 109 of the TULPS and by the Italian Ministry of the Interior decree of 7 January 2013. Legal basis: legal obligation (Art. 6(1)(c) GDPR).",
                 "<strong>Official tourism statistics</strong>, reported to the Autonomous Region of Sardinia (ROSS 1000 system) for ISTAT, the Italian National Institute of Statistics. Legal basis: legal obligation.",
@@ -2551,7 +2551,7 @@ PV = {
         "eyebrow": "Politique de confidentialité",
         "h1": "Comment nous traitons vos données",
         "intro": "Cette page explique quelles données personnelles le B&amp;B Merì collecte, pourquoi, à qui il les transmet et combien de temps il les conserve, comme le prévoit l'article 13 du règlement européen 2016/679 (RGPD).",
-        "updated": "Dernière mise à jour : 5 décembre 2026.",
+        "updated": "Dernière mise à jour : 6 décembre 2026.",
         "sections": [
             ("responsable", "Qui traite vos données", [
                 f"Le responsable du traitement est le B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italie (CIN {CIN}). Pour toute question sur vos données, écrivez-nous à {MAILTO} ou appelez le {PHONE_INTL}.",
@@ -2560,7 +2560,7 @@ PV = {
                 "<strong>Pour le check-in</strong>, avec le formulaire en ligne ou à l'arrivée : nom et prénom, sexe, date et lieu de naissance, nationalité et résidence de chaque hôte ; type, numéro et lieu de délivrance de la pièce d'identité ; dates d'arrivée et de départ.",
                 "<strong>Pour organiser le séjour</strong> : e-mail, téléphone, heure d'arrivée et les messages que vous nous envoyez.",
                 "<strong>En visitant le site</strong> : les données techniques de connexion, comme l'adresse IP (voir « Le site web »).",
-            ]]),
+            ], "Nous ne demandons ni photo ni copie de vos documents."]),
             ("finalites", "Pourquoi nous les utilisons", [[
                 "<strong>Déclaration des hôtes à la police</strong> (Questura) via le portail Alloggiati Web de la Police d'État, comme le prévoient l'article 109 du TULPS et le décret du ministère italien de l'Intérieur du 7 janvier 2013. Base légale : obligation légale (art. 6.1.c RGPD).",
                 "<strong>Statistiques officielles du tourisme</strong>, transmises à la Région autonome de Sardaigne (système ROSS 1000) pour l'ISTAT, l'institut national de statistique italien. Base légale : obligation légale.",
@@ -2609,7 +2609,7 @@ PV = {
         "eyebrow": "Política de privacidad",
         "h1": "Cómo tratamos tus datos",
         "intro": "Esta página explica qué datos personales recoge el B&amp;B Merì, por qué, a quién los comunica y cuánto tiempo los conserva, como exige el artículo 13 del Reglamento europeo 2016/679 (RGPD).",
-        "updated": "Última actualización: 5 de diciembre de 2026.",
+        "updated": "Última actualización: 6 de diciembre de 2026.",
         "sections": [
             ("responsable", "Quién trata tus datos", [
                 f"El responsable del tratamiento es el B&amp;B Merì, Via Alberto Lamarmora 18, 09124 Cagliari, Italia (CIN {CIN}). Para cualquier pregunta sobre tus datos, escríbenos a {MAILTO} o llámanos al {PHONE_INTL}.",
@@ -2618,7 +2618,7 @@ PV = {
                 "<strong>Para el check-in</strong>, con el formulario online o a la llegada: nombre y apellidos, sexo, fecha y lugar de nacimiento, ciudadanía y residencia de cada huésped; tipo, número y lugar de expedición del documento de identidad; fechas de llegada y salida.",
                 "<strong>Para organizar la estancia</strong>: e-mail, teléfono, hora de llegada y los mensajes que nos envías.",
                 "<strong>Al visitar la web</strong>: los datos técnicos de la conexión, como la dirección IP (ver «El sitio web»).",
-            ]]),
+            ], "No pedimos fotos ni copias de los documentos."]),
             ("finalidades", "Para qué los usamos", [[
                 "<strong>Registro de los huéspedes ante la policía</strong> (Questura) a través del portal Alloggiati Web de la Policía del Estado, como establecen el artículo 109 del TULPS y el decreto del Ministerio del Interior italiano del 7 de enero de 2013. Base jurídica: obligación legal (art. 6.1.c RGPD).",
                 "<strong>Estadísticas oficiales de turismo</strong>, comunicadas a la Región Autónoma de Cerdeña (sistema ROSS 1000) para el ISTAT, el instituto nacional de estadística italiano. Base jurídica: obligación legal.",

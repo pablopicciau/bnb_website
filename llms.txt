@@ -4,7 +4,7 @@
 > Bed & Breakfast in the Castello district, the historic centre of Cagliari, Sardinia: rooms with private bathroom, free Wi-Fi, air conditioning, drinkable tap water and transfer on request.
 
 Sito ufficiale / Official website: https://www.meribnb.it/ (italiano, English, français, español).
-Aggiornato il / Last updated: 2026-12-05.
+Aggiornato il / Last updated: 2026-12-06.
 
 ## In breve (italiano)
 
@@ -135,4 +135,4 @@ Aggiornato il / Last updated: 2026-12-05.
 - [How we handle your data — English](https://www.meribnb.it/en/privacy/): Privacy notice of B&B Merì in Cagliari: what data we ask for at check-in, why, who we share it with, how long we keep it and what your rights are.
 - [Comment nous traitons vos données — Français](https://www.meribnb.it/fr/confidentialite/): Politique de confidentialité du B&B Merì à Cagliari : données demandées pour le check-in, pourquoi, à qui elles sont transmises, durée de conservation et vos droits.
 - [Cómo tratamos tus datos — Español](https://www.meribnb.it/es/privacidad/): Política de privacidad del B&B Merì en Cagliari: qué datos pedimos para el check-in, por qué, a quién los comunicamos, cuánto tiempo los guardamos y tus derechos.
-- [Check-in online](https://form.jotform.com/262836960089066): modulo per gli ospiti che hanno già prenotato / form for guests who have already booked
+- [Check-in online](https://form.jotform.com/263382856876374): modulo per gli ospiti che hanno già prenotato / form for guests who have already booked
